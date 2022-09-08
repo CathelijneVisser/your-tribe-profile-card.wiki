@@ -1,4 +1,3 @@
-
 ![school 2](https://user-images.githubusercontent.com/112855711/189054873-ac124b3f-5a23-4f80-b51e-448bea8aa182.jpg)
 
 1. De hiërarchie is hier niet zo goed gelukt want alles is groot waardoor niks bijzonder groot is. Ik heb geen kleur gebruikt, maar alle info die niet meteen belangrijk is staat achter het kaartje en kun je tevoorschijn krijgen door op de knop te drukken.
@@ -20,4 +19,9 @@
 8.
 
 9.
+
+
+
+![school 4](https://user-images.githubusercontent.com/112855711/189069143-de4136bd-94ec-4157-9788-44d043c3b655.jpg)
+
 
