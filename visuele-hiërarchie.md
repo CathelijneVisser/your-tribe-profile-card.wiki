@@ -14,14 +14,15 @@
 
 6. Door dat de kleuren omgedraaid zijn valt mijn naam heel erg op. Ook is mijn naam groot en bovenaan. De knop heeft ook omgedraaide kleuren waardoor die ook opvalt.
 
-7. 
+7. Mijn naam staat groot bovenaan met wat witruimte eromheen. Links staat een foto en rechts 3 knoppen. 
 
-8.
+8. Mijn naam heeft een effect eromheen staan zodat het meer opvalt. En dan zijn er 2 kleine rondjes onder, een is een foto en de andere is een knop om meer informatie te krijgen. De knop heeft kleur.
 
-9.
+9. De box zelf is rond waardoor mijn naam mee rond gaat, dit valt op. Ook is mijn naam groot. De knop heeft kleur.
 
 
 
 ![school 4](https://user-images.githubusercontent.com/112855711/189069143-de4136bd-94ec-4157-9788-44d043c3b655.jpg)
 
+Mijn naam is in contrast met de achtergrond, en groot en centraal. Dan heb je een foto, en een knop die andere kaartjes uitvouwt met meer informatie. 
 
