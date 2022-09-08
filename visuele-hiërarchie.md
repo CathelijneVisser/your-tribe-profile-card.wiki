@@ -11,7 +11,7 @@
 
 4. Er is een gekleurde box om de grote letters heen staan. ook zit er wit ruimte omheen en staat alle niet meteen relevante informatie op een kaartje dat verborgen is.
 
-5.
+5. De foto staat op de achtergrond en de tekst is daardoor iets minder goed zichtbaar. Maar er is wel minder om naar te kijken.
 
 6.
 
