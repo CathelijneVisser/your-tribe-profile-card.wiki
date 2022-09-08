@@ -9,7 +9,7 @@
 
 3. Je ziet meteen de naam doordat hij groot is en bovenaan staat. Dan heb je bij het plaatje wat ruimte eromheen. Waarschijnlijk moet je scrollen om de rest van de informatie te lezen.
 
-4. 
+4. Er is een gekleurde box om de grote letters heen staan. ook zit er wit ruimte omheen en staat alle niet meteen relevante informatie op een kaartje dat verborgen is.
 
 5.
 
