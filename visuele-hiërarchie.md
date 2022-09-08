@@ -1,10 +1,11 @@
 
+![school 2](https://user-images.githubusercontent.com/112855711/189054873-ac124b3f-5a23-4f80-b51e-448bea8aa182.jpg)
 
 1. De hiërarchie is hier niet zo goed gelukt want alles is groot waardoor niks bijzonder groot is. Ik heb geen kleur gebruikt, maar alle info die niet meteen belangrijk is staat achter het kaartje en kun je tevoorschijn krijgen door op de knop te drukken.
 
 2. Mijn naam is groter dan de rest van de tekst en staat bovenaan, ook heeft het een gekleurde box eromheen. Maar door alle tekst die er op staat vind ik het erg rommelig overkomen.
 
-
+![school 3](https://user-images.githubusercontent.com/112855711/189054891-4404a27e-cfe5-4f90-83ed-19ad29392728.jpg)
 
 3. Je ziet meteen de naam doordat hij groot is en bovenaan staat. Dan heb je bij het plaatje wat ruimte eromheen. Waarschijnlijk moet je scrollen om de rest van de informatie te lezen.
 
